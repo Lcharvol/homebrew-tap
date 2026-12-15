@@ -1,6 +1,6 @@
 cask 'claude-god' do
-  version '2.29.0'
-  sha256 '92e8c362acfea96275ba6282ead8f31b800f7700ed8c78864f83680cf0ff01d7'
+  version '2.29.1'
+  sha256 '80c00fb211abaff8f75af7661843a08d77b8e91ec8a31adc6d3ccdeb7ab4cc5a'
 
   url "https://github.com/Lcharvol/Claude-God/releases/download/v#{version}/ClaudeGod.dmg"
   name 'Claude God'
